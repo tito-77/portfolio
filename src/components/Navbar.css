@@ -1,0 +1,36 @@
+/* @media (max-width: 768px) { */
+.navbar {
+  background-color: #222;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items:center;
+  color: rgb(0, 0, 0);
+  position:fixed;
+  top: 0;
+  left: 0;
+  right: 0%;
+  height: 4%;
+  
+
+}
+/* } */
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap:  1rem;
+  
+}
+
+.nav-links li a {
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* .logo {
+  font-size: 1.5rem;
+  height: 10px;
+} */
+

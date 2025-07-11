@@ -1,0 +1,101 @@
+.contact-container {
+  max-width: 600px;
+  margin: 5rem auto 2rem auto;
+  background: rgb(255, 255, 255);
+  border-radius: 1.5rem;
+  box-shadow: 0 6px 24px rgba(31, 38, 135, 0.13);
+  padding: 2.5rem 2rem;
+  text-align: center;
+  animation: fadeInUp 1s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.contact-title {
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: #2d3142;
+  margin-bottom: 1.2rem;
+  letter-spacing: 1px;
+}
+
+.contact-description {
+  font-size: 1.1rem;
+  color: #4f5d75;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  align-items: center;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  max-width: 420px;
+  padding: 0.9rem 1.1rem;
+  border: 1.5px solid #c3cfe2;
+  border-radius: 1rem;
+  font-size: 1rem;
+  font-family: inherit;
+  background: #f5f7fa;
+  color: #2d3142;
+  transition: border 0.2s;
+  resize: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border: 1.5px solid #38b6ff;
+  outline: none;
+}
+
+.contact-form button {
+  background: linear-gradient(90deg, #4f8cff 0%, #38b6ff 100%);
+  color: #fff;
+  border: none;
+  border-radius: 2rem;
+  padding: 0.9rem 2.2rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(72, 149, 239, 0.15);
+  transition: background 0.2s, transform 0.2s;
+}
+
+.contact-form button:hover {
+  background: linear-gradient(90deg, #38b6ff 0%, #4f8cff 100%);
+  transform: translateY(-2px) scale(1.04);
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+  .contact-container {
+    padding: 1.2rem 0.5rem;
+    margin: 4rem 0.2rem 1.5rem 0.2rem;
+  }
+  .contact-title {
+    font-size: 1.4rem;
+  }
+  .contact-description {
+    font-size: 1rem;
+  }
+  .contact-form input,
+  .contact-form textarea {
+    max-width: 98vw;
+  }
+}

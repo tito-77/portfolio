@@ -1,0 +1,93 @@
+.about-container {
+  max-width: 800px;
+  margin: 5rem auto 2rem auto;
+  background: rgba(255,255,255,0.92);
+  border-radius: 1.5rem;
+  box-shadow: 0 6px 24px rgba(31, 38, 135, 0.13);
+  padding: 2.5rem 2rem;
+  text-align: center;
+  animation: fadeInUp 1s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.about-title {
+  font-size: 2.3rem;
+  font-weight: 700;
+  color: #2d3142;
+  margin-bottom: 1.2rem;
+  letter-spacing: 1px;
+}
+
+.about-description {
+  font-size: 1.15rem;
+  color: #4f5d75;
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+.about-skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.1rem;
+  margin-bottom: 1.5rem;
+}
+
+.skill-badge {
+  background: linear-gradient(90deg, #4f8cff 0%, #38b6ff 100%);
+  color: #fff;
+  border-radius: 1.2rem;
+  padding: 0.5rem 1.3rem;
+  font-size: 1rem;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(72, 149, 239, 0.10);
+  margin: 0.2rem 0;
+  transition: transform 0.18s;
+}
+
+.skill-badge:hover {
+  transform: scale(1.07);
+  background: linear-gradient(90deg, #38b6ff 0%, #4f8cff 100%);
+}
+
+.about-contact {
+  margin-top: 2rem;
+  font-size: 1.08rem;
+}
+
+.about-contact a {
+  color: #38b6ff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.2s;
+}
+
+.about-contact a:hover {
+  color: #2d3142;
+  text-decoration: underline;
+}
+
+/* Fade-in animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 700px) {
+  .about-container {
+    padding: 1.2rem 0.5rem;
+    margin: 4rem 0.2rem 1.5rem 0.2rem;
+  }
+  .about-title {
+    font-size: 1.5rem;
+  }
+  .about-description {
+    font-size:1 rem;
+  }
+}
